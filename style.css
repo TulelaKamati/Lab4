@@ -1,0 +1,192 @@
+
+:root {
+  --bg: #F4F2F3;          
+  --accent: #C0A9BD;      
+  --accent-dark: #a0889f; 
+  --input-border: #94A7AE;
+  --text: #64766A;        
+  --white: #ffffff;
+}
+
+/* 🌙 Dark Mode Variables */
+body.dark {
+  --bg: #1e1e1e;
+  --accent: #7a5c77;
+  --accent-dark: #60495e;
+  --input-border: #444;
+  --text: #ddd;
+  --white: #2c2c2c;
+}
+
+.h1{
+font-size:x-large;
+
+
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(to bottom right, var(--bg), var(--input-border));
+  transition: background 0.3s, color 0.3s;
+}
+
+
+#darkToggle {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 8px 16px;
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+#darkToggle:hover {
+  background: var(--accent-dark);
+}
+
+#darkToggle {
+  padding: 6px 12px;   
+  font-size: 14px;      
+  width: auto;          }
+
+
+
+.login-box {
+  background: var(--white);
+  padding: 35px 28px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  width: 850px;
+  max-width: 100%;
+  margin-bottom: 30px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.login-box h2 {
+  text-align: center;
+  color: var(--text);
+  margin-bottom: 20px;
+}
+
+
+.input-box {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+.input-box label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: var(--text);
+}
+.input-box input {
+  padding: 10px;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  font-size: 14px;
+  background: var(--white);
+  color: var(--text);
+}
+
+
+fieldset {
+  border: 1px solid var(--input-border);
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+legend {
+  font-weight: bold;
+  color: var(--text);
+}
+.gender-category {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+  color: var(--text);
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+button:hover {
+  background: var(--accent-dark);
+}
+
+
+table {
+  width: 90%;
+  max-width: 850px;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: background 0.3s;
+}
+table thead {
+  background: var(--accent);
+  color: var(--white);
+}
+table th, table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--input-border);
+  color: var(--text);
+}
+table tbody tr:nth-child(even) {
+  background: var(--bg);
+}
+
+
+body.dark {
+  background: linear-gradient(to bottom right, #222, #444);
+  color: #f4f2f3;
+}
+body.dark .login-box {
+  background: #2c2c2c;
+  color: #f4f2f3;
+}
+body.dark input,
+body.dark fieldset {
+  background: #3b3b3b;
+  border: 1px solid #555;
+  color: #f4f2f3;
+}
+body.dark button {
+  background: #94A7AE;
+}
+body.dark button:hover {
+  background: #64766A;
+}
+body.dark table {
+  background: #2c2c2c;
+}
+body.dark table thead {
+  background: #444;
+}
